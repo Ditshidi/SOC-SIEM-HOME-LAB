@@ -1,0 +1,4 @@
+SecurityEvent
+| where EventID == 4625
+| summarize FailedLogins = count() by Account
+| order by FailedLogins desc
